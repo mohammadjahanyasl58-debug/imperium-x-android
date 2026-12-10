@@ -1,0 +1,21 @@
+{
+  "name": "imperium-x-mobile",
+  "version": "1.0.0",
+  "private": true,
+  "description": "IMPERIUM X Android application source",
+  "scripts": {
+    "web:check": "node scripts/check-html.js",
+    "android:add": "cap add android",
+    "android:sync": "cap sync android",
+    "android:open": "cap open android",
+    "android:debug": "cd android && gradlew assembleDebug",
+    "android:release": "cd android && gradlew bundleRelease"
+  },
+  "dependencies": {
+    "@capacitor/android": "^7.4.3",
+    "@capacitor/core": "^7.4.3"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "^7.4.3"
+  }
+}
